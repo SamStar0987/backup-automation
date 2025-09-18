@@ -1,16 +1,23 @@
 # Backup Automation Script
 
-## 📌 Overview
-This project is a simple Linux Bash script that creates compressed backups of important files and stores them in a `backups` folder.  
-It is designed to show automation, scripting, and Linux fundamentals.
+This is a beginner-friendly **Linux backup automation project**.  
+It creates a compressed archive (`.tar.gz`) of important directories and saves them into a `backups/` folder with timestamps.  
 
-## ⚙️ How It Works
-- Collects files from a defined directory
-- Creates a `.tar.gz` archive with a timestamp
-- Saves backups in the `backups/` folder
-- Prints a message when the backup is complete
+✅ Useful for learning **Linux shell scripting**, **automation**, and **GitHub project management**.  
+✅ Demonstrates real-world skills for **DevOps / Cloud Engineer** career paths.  
 
-## ▶️ How to Run
-1. Make sure the script is executable:
+---
+
+## Features
+- Simple Bash script (`backup.sh`)
+- Stores backups in `backups/` folder
+- Timestamps each backup file
+- Easy to customize for any directory
+
+---
+
+## How to Run
+1. Clone this repo:
    ```bash
-   chmod +x scripts/backup.sh
+   git clone git@github.com:SamStar0987/backup-automation.git
+   cd backup-automation/scripts
